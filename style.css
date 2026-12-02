@@ -38,6 +38,38 @@ p, label{
     margin-top: 1rem;
 }
 
+.question-panel {
+    margin-top: 1.2rem;
+    padding: 1.2rem;
+    border-radius: 1rem;
+    background-color: bisque;
+}
+
+.answers {
+    display: grid;
+    gap: 0.7rem;
+    margin-top: 0.5rem;
+}
+
+.answerButton {
+    padding: 0.8rem;
+    text-align: left;
+    border: 2px solid #cbd531;
+    border-radius: 0.7rem;
+    background-color: ivory;
+    cursor: pointer;
+}
+
+.answerButton.correct {
+    background-color: #03923c;
+    border-color: cornsilk;
+}
+
+.answerButton.incorrect {
+    background-color: #e91908;
+    border-color: cornsilk;
+}
+
 button {
     border-radius: 1rem;
     font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;

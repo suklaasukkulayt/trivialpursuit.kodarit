@@ -129,12 +129,28 @@ async function movePlayer(steps){
 
 function showQuestion(question, category){
     questionText.textContent = question.question;
+    answersElement.innerHTML = "";
+    
 
     question.answers.forEach((answer, index)=>{
         const button = document.createElement("button");
-        answersElement.append(button);
+        button.className = "answerButton";
         button.textContent = answer;
+        button.addEventListener("click", () => {
+            checkAnswer(index, question, button);
+            
+            console.log("Clicked: " + answer + " Index: " + index);
+        });
+        answersElement.append(button);
     });
+}
+
+function checkAnswer(index, question, button) {
+    if (index != question.correctAnswer){
+        button.classList.add("incorrect");
+    } else {
+        button.classList.add("correct");
+    }
 }
 
 function getCategoryAtPosition(position){
